@@ -46,12 +46,10 @@ flowchart LR
 |---|---|
 | [Automated Pipeline Render Preview](demo/synthetic_e2e_sample.mp4) | Generated `1080x1920` H.264/AAC render preview from the automated pipeline |
 | [Bilingual RTL/LTR Subtitle Sample](demo/sample_captions_preview.ass) | Safe mock subtitle sample with Arabic (RTL) and English (LTR) styling |
-| Before / after comparison — `(Coming Soon)` | Side-by-side raw recording vs. edited vertical output |
-| 60-second live terminal run — `(Coming Soon)` | Screen recording of a full agent execution, from raw clip to export |
 
 <video src="demo/synthetic_e2e_sample.mp4" controls width="640"></video>
 
-Demo media is added before publication; see [demo/README.md](demo/README.md) for the asset checklist.
+See [demo/README.md](demo/README.md) for details on the included sample artifacts.
 
 ## Commercial Licensing & Access
 
